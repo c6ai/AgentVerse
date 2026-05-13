@@ -4,13 +4,13 @@ uvicorn
 py3langid
 setuptools-scm
 openai==1.1.0
-opencv-python==4.8.0.76
+opencv-python==4.8.1.78
 gradio
 httpx[socks]==0.25.0
 astunparse
-langchain==0.0.157
+langchain==0.3.30
 scikit-learn
-pydantic==1.10.7
+pydantic==1.10.13
 typing-extensions==4.5.0
 typing-inspect==0.8.0
 colorlog
